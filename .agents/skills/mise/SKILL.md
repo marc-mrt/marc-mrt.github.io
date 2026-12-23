@@ -4,7 +4,7 @@ description: How to prepare the marc-mrt.github.io worktree and what proves a ch
 ---
 
 ## Install
-`mise trust && mise install` (Hugo 0.152.2; no package dependencies).
+Hugo 0.152.2 comes from the dev shell in `flake.nix`: `direnv allow` once per worktree, or prefix commands with `nix develop -c`. No package dependencies.
 
 ## Services
 None.
